@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CALCULADORA_REDES.Core/1.0.0": {
+        "runtime": {
+          "CALCULADORA_REDES.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CALCULADORA_REDES.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

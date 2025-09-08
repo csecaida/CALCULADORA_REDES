@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "EWXS6jATVJc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\csecaida\\Downloads\\CISCO\\CALCULADORA_REDES\\CALCULADORA_REDES\\CALCULADORA_REDES.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\csecaida\\.nuget\\packages\\closedxml\\0.105.0\\closedxml.0.105.0.nupkg.sha512",
+    "C:\\Users\\csecaida\\.nuget\\packages\\closedxml.parser\\2.0.0\\closedxml.parser.2.0.0.nupkg.sha512",
+    "C:\\Users\\csecaida\\.nuget\\packages\\documentformat.openxml\\3.1.1\\documentformat.openxml.3.1.1.nupkg.sha512",
+    "C:\\Users\\csecaida\\.nuget\\packages\\documentformat.openxml.framework\\3.1.1\\documentformat.openxml.framework.3.1.1.nupkg.sha512",
+    "C:\\Users\\csecaida\\.nuget\\packages\\excelnumberformat\\1.1.0\\excelnumberformat.1.1.0.nupkg.sha512",
+    "C:\\Users\\csecaida\\.nuget\\packages\\markdig\\0.41.3\\markdig.0.41.3.nupkg.sha512",
+    "C:\\Users\\csecaida\\.nuget\\packages\\questpdf\\2025.7.1\\questpdf.2025.7.1.nupkg.sha512",
+    "C:\\Users\\csecaida\\.nuget\\packages\\questpdf.markdown\\1.40.0\\questpdf.markdown.1.40.0.nupkg.sha512",
+    "C:\\Users\\csecaida\\.nuget\\packages\\rbush.signed\\4.0.0\\rbush.signed.4.0.0.nupkg.sha512",
+    "C:\\Users\\csecaida\\.nuget\\packages\\sixlabors.fonts\\1.0.0\\sixlabors.fonts.1.0.0.nupkg.sha512",
+    "C:\\Users\\csecaida\\.nuget\\packages\\skiasharp\\3.119.0\\skiasharp.3.119.0.nupkg.sha512",
+    "C:\\Users\\csecaida\\.nuget\\packages\\skiasharp.nativeassets.macos\\3.119.0\\skiasharp.nativeassets.macos.3.119.0.nupkg.sha512",
+    "C:\\Users\\csecaida\\.nuget\\packages\\skiasharp.nativeassets.win32\\3.119.0\\skiasharp.nativeassets.win32.3.119.0.nupkg.sha512",
+    "C:\\Users\\csecaida\\.nuget\\packages\\system.io.packaging\\8.0.1\\system.io.packaging.8.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

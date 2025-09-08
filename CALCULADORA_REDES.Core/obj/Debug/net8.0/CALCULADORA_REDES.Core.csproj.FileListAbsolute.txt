@@ -1,0 +1,11 @@
+C:\Users\csecaida\Downloads\CISCO\CALCULADORA_REDES\CALCULADORA_REDES.Core\bin\Debug\net8.0\CALCULADORA_REDES.Core.deps.json
+C:\Users\csecaida\Downloads\CISCO\CALCULADORA_REDES\CALCULADORA_REDES.Core\bin\Debug\net8.0\CALCULADORA_REDES.Core.dll
+C:\Users\csecaida\Downloads\CISCO\CALCULADORA_REDES\CALCULADORA_REDES.Core\bin\Debug\net8.0\CALCULADORA_REDES.Core.pdb
+C:\Users\csecaida\Downloads\CISCO\CALCULADORA_REDES\CALCULADORA_REDES.Core\obj\Debug\net8.0\CALCULADORA_REDES.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\csecaida\Downloads\CISCO\CALCULADORA_REDES\CALCULADORA_REDES.Core\obj\Debug\net8.0\CALCULADORA_REDES.Core.AssemblyInfoInputs.cache
+C:\Users\csecaida\Downloads\CISCO\CALCULADORA_REDES\CALCULADORA_REDES.Core\obj\Debug\net8.0\CALCULADORA_REDES.Core.AssemblyInfo.cs
+C:\Users\csecaida\Downloads\CISCO\CALCULADORA_REDES\CALCULADORA_REDES.Core\obj\Debug\net8.0\CALCULADORA_REDES.Core.csproj.CoreCompileInputs.cache
+C:\Users\csecaida\Downloads\CISCO\CALCULADORA_REDES\CALCULADORA_REDES.Core\obj\Debug\net8.0\CALCULADORA_REDES.Core.dll
+C:\Users\csecaida\Downloads\CISCO\CALCULADORA_REDES\CALCULADORA_REDES.Core\obj\Debug\net8.0\refint\CALCULADORA_REDES.Core.dll
+C:\Users\csecaida\Downloads\CISCO\CALCULADORA_REDES\CALCULADORA_REDES.Core\obj\Debug\net8.0\CALCULADORA_REDES.Core.pdb
+C:\Users\csecaida\Downloads\CISCO\CALCULADORA_REDES\CALCULADORA_REDES.Core\obj\Debug\net8.0\ref\CALCULADORA_REDES.Core.dll
